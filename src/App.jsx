@@ -40,12 +40,7 @@ function Home() {
       </div>
       <div style={styles.info}>
         <p><strong>Test Credentials:</strong></p>
-        <div style={styles.creds}>
-          <div>🔵 Admin: admin@test.com / admin123</div>
-          <div>🟡 HR: hr@test.com / hr123</div>
-          <div>🟢 Employee: employee@test.com / emp123</div>
-          <div>🔴 Umer: umer@company.com / 123456</div>
-        </div>
+   
       </div>
     </div>
   );
