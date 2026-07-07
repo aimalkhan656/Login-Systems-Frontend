@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://auth-system-x6nu.onrender.com/api'',
+  baseURL: 'https://auth-system-x6nu.onrender.com/api',
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
