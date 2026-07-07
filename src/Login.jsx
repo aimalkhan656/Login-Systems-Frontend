@@ -140,16 +140,7 @@ function Login() {
           </button>
         </form>
         
-        <div style={styles.credentials}>
-          <p style={styles.credTitle}><strong>Test Credentials:</strong></p>
-          <div style={styles.credRow}>🔵 <strong>Admin:</strong> admin@test.com / admin123</div>
-          <div style={styles.credRow}>🟡 <strong>HR:</strong> hr@test.com / hr123</div>
-          <div style={styles.credRow}>🟢 <strong>Employee:</strong> employee@test.com / emp123</div>
-          <div style={styles.credRow}>🔴 <strong>Umer:</strong> umer@company.com / 123456</div>
-          <div style={styles.credRow}>🟠 <strong>Salar:</strong> salar@company.com / 123456</div>
-          <div style={styles.credRow}>🟣 <strong>Faris:</strong> faris@company.com / 123456</div>
-          <div style={styles.credRow}><small style={{color: '#999'}}>👆 Click on any credential and type it manually</small></div>
-        </div>
+  
       </div>
     </div>
   );
