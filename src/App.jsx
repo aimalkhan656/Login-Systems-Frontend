@@ -39,7 +39,6 @@ function Home() {
         </Link>
       </div>
       <div style={styles.info}>
-        <p><strong>Test Credentials:</strong></p>
    
       </div>
     </div>
